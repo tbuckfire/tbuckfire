@@ -1,6 +1,6 @@
 # Hi, I'm Toby Buckfire 👋
 
-M.S. Computer Science student at the **University of Michigan** (graduating May 2027). B.S. in Data Science and Computer Science with a minor in Korean Language (May 2026, GPA 3.84).
+M.S. Computer Science student at the **University of Michigan**. B.S. in Data Science and Computer Science with a minor in Korean Language (May 2026, GPA 3.84).
 
 📧 tqbuck@umich.edu · 🔗 [LinkedIn](https://www.linkedin.com/in/toby-buckfire-380369216/)
 
