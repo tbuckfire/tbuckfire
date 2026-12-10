@@ -1,27 +1,54 @@
-# Toby Buckfire
+# Hi, I'm Toby Buckfire 👋
 
-## Contact
-Email: tqbuck@umich.edu
+M.S. Computer Science student at the **University of Michigan** (graduating May 2027). B.S. in Data Science and Computer Science with a minor in Korean Language (May 2026, GPA 3.84).
 
-LinkedIn: https://www.linkedin.com/in/toby-buckfire-380369216/
+📧 tqbuck@umich.edu · 🔗 [LinkedIn](https://www.linkedin.com/in/toby-buckfire-380369216/)
 
-## Introduction
+---
 
-Hi, my name is Toby Buckfire. I'm a Masters Student at the University of Michigan studying Computer Science. In May 2026, I graduated from University of Michigan with a Bachelor's in Computer Science and Data Science.
+## 💼 Experience
 
-This past summer I was a Data Science Intern for Rankings Right Now. I was also a Grader for EECS 376 at the University of Michigan for my final two semesters. Over the school year I was also a Software Engineer / Data Analyst for Rankings Right Now. In 2025, I worked as a Data Analyst Intern at Blue Zebra Marketing.
+**Consumers Energy**, Data Science Intern, Applications & Analytics *(Summer 2026)*
+- Led the migration of a legacy Power BI gas outage request app to a .NET application with a TypeScript front end on an Agile team. Won the company-wide intern project competition.
+- Built an end-to-end PySpark pipeline on Databricks that parses ECMWF GRIB weather data and joins it with outage and grid asset data.
+- Trained neural network and XGBoost models to predict storm-related power outages. The model is projected to save ~$1–2M per year.
 
-## Relevant Coursework
-Operating Systems, Advanced Scalable Systems for Agentic AI, Web Systems, Human-Centered Software Design, Intro to Machine Learning, Data Mining (planned for Winter 2026), Intro to Cybersecurity, Data Structures and Algorithms, Applied Regression Analysis
+**Rankings Right Now**, Software Engineer / Data Analyst *(Aug 2025 – Dec 2025)*
+- Built a custom Elo-based rating system for real-time live-game sports rankings.
 
-## GitHub Projects
+**University of Michigan**, EECS 376 Grader *(Sep 2025 – Apr 2026)*
 
-I have four projects on my GitHub.
+**Blue Zebra Marketing**, Data Analyst Intern *(Summer 2025)*
 
-The first project is a black-and-white image colorizer. This project uses Python and a GAN-based machine learning model to automatically convert grayscale images into color.
+---
 
-The second project is an automatic TikTok/Reddit story video generator. This program pulls data from Reddit, generates AI voiceovers (TTS), and automatically combines them with background footage to create videos.
+## 🚀 Projects
 
-The third project is a Reddit sentiment analysis project. It's a model that predicts how much people will like or dislike a post based on the content of the comments.
+| Project | Description | Tech |
+|---|---|---|
+| [Buckshot Roulette Remake](https://github.com/tbuckfire/buckshot_remake) | A recreation of the video game *Buckshot Roulette*, playable in the terminal | Python |
+| [Image Colorization](https://github.com/tbuckfire/MDST-Image-Colorization-W23) | A GAN that converts black-and-white images to color (Michigan Data Science Team project) | Python, TensorFlow |
+| [TikTok/Reddit Video Generator](https://github.com/tbuckfire/W24-TikTokVideos) | Pulls Reddit stories, generates AI voiceovers and combines them with background footage into short videos automatically (MDST team project) | Python, TTS |
+| [Reddit ML Analyzer](https://github.com/svkislenkov/f24mdst) | Predicts how a post will be received from the sentiment of its comments (MDST team project) | Python, NLP |
 
-The last project is "Buckshot Roulette." This project recreates the popular video game in Python, playable as a terminal game.
+**In progress:** *Index-Guided KV-Cache Selection for LLM Serving*. A team project extending a hierarchical document index to choose which KV-cache pages to load at decode time, benchmarked against Quest-style sparse attention (Python, vLLM/SGLang, LMCache).
+
+---
+
+## 📚 Coursework
+
+**Graduate:** Operating Systems, Advanced Operating Systems Projects, Advanced Scalable Systems for Agentic AI
+**Undergraduate:** Data Structures & Algorithms, Web Systems, Computer Organization, Computer Security, Machine Learning, Data Mining, Foundations of Computer Science
+
+---
+
+## 🛠️ Skills
+
+**Languages:** Python, C/C++, Java, JavaScript, TypeScript, SQL, R
+**Tools:** React, Flask, .NET, PySpark, Databricks, AWS, Git, PyTorch, TensorFlow, scikit-learn, XGBoost, Agile/Scrum, AI coding tools
+
+---
+
+## 🎮 Outside of Code
+
+Tank player and captain on the **UMich Esports Overwatch Varsity Team**. Finished Overwatch Season 15 ranked #9 Tank on the NA leaderboard, and I've attended BlizzCon, the Overwatch World Cup and the final OWL Grand Finals.
